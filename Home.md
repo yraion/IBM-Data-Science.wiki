@@ -1,7 +1,7 @@
 Bem vindo a minha wiki com notas de estudos para IBM Data Science Professional Certificate
 [URL do meu certificado](https://www.coursera.org/account/accomplishments/professional-cert/A3LZ8GUY73M9)
 
-1. O que é ciência de Dados?
+1. **## O que é ciência de Dados?**
 * [Defining Data Science](https://github.com/yraion/IBM-Data-Science/wiki/1.1.1.Defining-Data-Science)
 * [What Do Data Scientists Do?](https://github.com/yraion/IBM-Data-Science/wiki/1.1.2.What-Do-Data-Scientists-Do%3F)
 * [Big Data and Data Mining](https://github.com/yraion/IBM-Data-Science/wiki/1.2.1.Big-Data-and-Data-Mining)
@@ -9,7 +9,7 @@ Bem vindo a minha wiki com notas de estudos para IBM Data Science Professional C
 * [Data Science in Business](https://github.com/yraion/IBM-Data-Science/wiki/1.3.1.Data-Science-in-Business)
 * [Careers and Recruiting in Data Science](https://github.com/yraion/IBM-Data-Science/wiki/1.3.2.Careers-and-Recruiting-in-Data-Science)
 * [The Report Structure](https://github.com/yraion/IBM-Data-Science/wiki/1.3.3.The-Report-Structure)
-2. Tools for Data Science
+**## 2. Tools for Data Science**
 * [Data Science Tools - Open Source Tools](https://github.com/yraion/IBM-Data-Science/wiki/2.1.2.1.Data-Science-Tools_Open-Source-Tools)
 * [Data Science Tools - Commercial Tools](https://github.com/yraion/IBM-Data-Science/wiki/2.1.2.2.Data-Science-Tools_Commercial-Tools)
 * [Data Science Tools - Cloud Based Tools](https://github.com/yraion/IBM-Data-Science/wiki/2.1.2.3.Data-Science-Tools_Cloud-Based-Tools)
@@ -23,53 +23,53 @@ Bem vindo a minha wiki com notas de estudos para IBM Data Science Professional C
 * [Week 2 - Graded Quiz](https://github.com/yraion/IBM-Data-Science/wiki/2.2.Graded-Quiz)
 * [Week 3 - Graded Quiz](https://github.com/yraion/IBM-Data-Science/wiki/2.3.Graded-Quiz)
 * [Peer-graded Assignment](https://dataplatform.cloud.ibm.com/analytics/notebooks/v2/1071329d-1207-48f2-9e8c-b9254e84392e/view?access_token=d618df046a0a5ff27c4a01c74cd8600f214c3546ebb623c10faf9249b61122d3)
-3. Data Science Methodology
+## **3. Data Science Methodology**
 * [From Problem to Approach and From Requirements to Collection](https://github.com/yraion/IBM-Data-Science/wiki/3.1.From-Problem-to-Approach-and-From-Requirements-to-Collection)
 * [From Understanding to Preparation](https://github.com/yraion/IBM-Data-Science/wiki/3.2.From-Understanding-to-Preparation)
 * [From Deployment to Feedback](https://github.com/yraion/IBM-Data-Science/wiki/3.3.From-Deployment-to-Feedback)
-* 4. Python for Data Science, AI & Development
+## *** 4. Python for Data Science, AI & Development**
 * [Python Basics](https://github.com/yraion/IBM-Data-Science/wiki/4.1.Python-Basics)
 * [Python Data Structures](https://github.com/yraion/IBM-Data-Science/wiki/4.2.Python-Data-Structures)
 * [Python Programming Fundamentals](https://github.com/yraion/IBM-Data-Science/wiki/4.3.Python-Programming-Fundamentals)
 * [Working with Data in Python](https://github.com/yraion/IBM-Data-Science/wiki/4.4.Working-with-Data-in-Python)
 * [APIs, and Data Collection](https://github.com/yraion/IBM-Data-Science/wiki/4.5.APIs,-and-Data-Collection)
-5. Python Project for Data Science
+**## 5. Python Project for Data Science**
 * [Crowdsourcing Short squeeze Dashboard](https://github.com/yraion/IBM-Data-Science/wiki/5.1.Crowdsourcing-Short-squeeze-Dashboard)
 * [Peer-graded Assignment: Analyzing Historical Stock/Revenue Data and Building a Dashboard](https://github.com/yraion/IBM-Data-Science/wiki/5.2.Peer-graded-Assignment-Analyzing-Historical-Stock-Revenue-Data-and-Building-a-Dashboard)
-* 6a. Data Engineering Foundations Specialization - Introduction to Relational Databases (RDBMS)
+**## * 6a. Data Engineering Foundations Specialization - Introduction to Relational Databases (RDBMS)**
 * [Course Introduction](https://github.com/yraion/IBM-Data-Science/wiki/DEFS.4.0.Course-Introduction)
 * [Relational Database Concepts](https://github.com/yraion/IBM-Data-Science/wiki/DEFS.4.1.Relational-Database-Concepts)
 * [Using Relational Databases](https://github.com/yraion/IBM-Data-Science/wiki/DEFS.4.2.Using-Relational-Databases)
 * [MySQL and PostgreSQL](https://github.com/yraion/IBM-Data-Science/wiki/DEFS.4.3.MySQL-and-PostgreSQL)
 * [Course Assignment](https://github.com/yraion/IBM-Data-Science/wiki/DEFS.4.4.Course-Assignment)
-6. Databases and SQL for Data Science with Python
+## **6. Databases and SQL for Data Science with Python**
 * [Getting Started with SQL](https://github.com/yraion/IBM-Data-Science/wiki/6.1.Getting-Started-with-SQL)
 * [Introduction to Relational Databases and Tables](https://github.com/yraion/IBM-Data-Science/wiki/6.2.Introduction-to-Relational-Databases-and-Tables)
 * [Intermediate SQL](https://github.com/yraion/IBM-Data-Science/wiki/6.3.Intermediate-SQL)
 * [Accessing Databases using Python](https://github.com/yraion/IBM-Data-Science/wiki/6.4.Accessing-Databases-using-Python)
 * [Course Assignment](https://github.com/yraion/IBM-Data-Science/wiki/6.5.Course-Assignment)
 * [Bonus Module: Advanced SQL for Data Engineer](https://github.com/yraion/IBM-Data-Science/wiki/6.6.Bonus-Module:-Advanced-SQL-for-Data-Engineer)
-7. Data Analysis with Python
+**## 7. Data Analysis with Python**
 * [Importing Datasets](https://github.com/yraion/IBM-Data-Science/wiki/7.1.Importing-Datasets/_edit)
 * [Data Wrangling](https://github.com/yraion/IBM-Data-Science/wiki/7.2.Data-Wrangling)
 * [Exploratory Data Analysis](https://github.com/yraion/IBM-Data-Science/wiki/7.3.Exploratory-Data-Analysis/_edit)
 * [Model Development](https://github.com/yraion/IBM-Data-Science/wiki/7.4.Model-Development)
 * [Model Evaluation](https://github.com/yraion/IBM-Data-Science/wiki/7.5.Model-Evaluation)
 * [Final Assignment](https://github.com/yraion/IBM-Data-Science/wiki/7.6.Final-Assignment)
-8. Data Visualization with Python
+**## 8. Data Visualization with Python**
 * [Introduction to Data Visualization Tools](https://github.com/yraion/IBM-Data-Science/wiki/8.1.Introduction-to-Data-Visualization-Tools/_edit)
 * [Basic and Specialized Visualization Tools](https://github.com/yraion/IBM-Data-Science/wiki/8.2.Basic-and-Specialized-Visualization-Tools)
 * [Advanced Visualizations and Geospatial Data](https://github.com/yraion/IBM-Data-Science/wiki/8.3.Advanced-Visualizations-and-Geospatial-Data)
 * [Creating Dashboards with Plotly and Dash](https://github.com/yraion/IBM-Data-Science/wiki/8.4.Creating-Dashboards-with-Plotly-and-Dash)
 * [Final Project & Exam](https://github.com/yraion/IBM-Data-Science/wiki/8.5.Final-Project-&-Exam)
-9. Machine Learning with Python
+**## 9. Machine Learning with Python**
 1. [Introduction to Machine Learning](https://github.com/yraion/IBM-Data-Science/wiki/9.1.Introduction-to-Machine-Learning)
 1. [Regression](https://github.com/yraion/IBM-Data-Science/wiki/9.2.Regression)
 1. [Classification](https://github.com/yraion/IBM-Data-Science/wiki/9.3.Classification)
 1. [Clustering](https://github.com/yraion/IBM-Data-Science/wiki/9.4.Clustering)
 1. [Recommender Systems](https://github.com/yraion/IBM-Data-Science/wiki/9.5.Recommender-Systems)
 1. [Final Project](https://github.com/yraion/IBM-Data-Science/wiki/9.6.Final-Project)
-1. 10. Applied Data Science Capstone
+**## 1. 10. Applied Data Science Capstone**
 1. [Introduction](https://github.com/yraion/IBM-Data-Science/wiki/10.1.Introduction)
 1. [Exploratory Data Analysis (EDA)](https://github.com/yraion/IBM-Data-Science/wiki/10.2.Exploratory-Data-Analysis-(EDA))
 1. [Interactive Visual Analytics and Dashboard](https://github.com/yraion/IBM-Data-Science/wiki/10.3.Interactive-Visual-Analytics-and-Dashboard)
