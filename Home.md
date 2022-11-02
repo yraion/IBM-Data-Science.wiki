@@ -2,8 +2,6 @@ Bem vindo a minha wiki com notas de estudos para IBM Data Science Professional C
 [URL do meu certificado](https://www.coursera.org/account/accomplishments/professional-cert/A3LZ8GUY73M9)
 
 1. O que é ciência de Dados?
-
-1. What is Data Science?
 * [Defining Data Science](https://github.com/yraion/IBM-Data-Science/wiki/1.1.1.Defining-Data-Science)
 * [What Do Data Scientists Do?](https://github.com/yraion/IBM-Data-Science/wiki/1.1.2.What-Do-Data-Scientists-Do%3F)
 * [Big Data and Data Mining](https://github.com/yraion/IBM-Data-Science/wiki/1.2.1.Big-Data-and-Data-Mining)
