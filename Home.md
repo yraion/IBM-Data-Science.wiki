@@ -1,6 +1,8 @@
 Bem vindo a minha wiki com notas de estudos para IBM Data Science Professional Certificate
 [URL do meu certificado](https://www.coursera.org/account/accomplishments/professional-cert/A3LZ8GUY73M9)
 
+![](https://images.credly.com/size/220x220/images/28944969-813a-43b9-944f-7910111ce764/Professional_Certificate_-_Data_Science.png)
+
 ## 1. O que é ciência de Dados?</H3>
 * [Defining Data Science](https://github.com/yraion/IBM-Data-Science/wiki/1.1.1.Defining-Data-Science)
 * [What Do Data Scientists Do?](https://github.com/yraion/IBM-Data-Science/wiki/1.1.2.What-Do-Data-Scientists-Do%3F)
